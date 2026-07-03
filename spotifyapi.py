@@ -6,8 +6,8 @@ import time
 
 sp = spotipy.Spotify(
     auth_manager=SpotifyOAuth(
-        client_id="4cc5779bd334403ca044e70f9ba0a2cb",
-        client_secret="12960f3a12894baea7ea9faea8240859",
+        client_id="",
+        client_secret="",
         redirect_uri="http://127.0.0.1:8888/callback",
         scope="playlist-read-private user-library-read"
     )
